@@ -42,7 +42,7 @@
     "eslint-plugin-ember": "^10.6.1",
     "eslint-plugin-mocha": "^9.0.0",
     "eslint-plugin-node": "^11.1.0",
-    "glob": "^8.1.0",
+    "glob": "^14.0.6",
     "mocha": "^11.7.5",
     "mocha-eslint": "^7.0.0",
     "release-plan": "^0.17.4",
